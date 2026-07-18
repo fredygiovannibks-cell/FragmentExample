@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tampilan dari MainActivity"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Menempelkan Fragment Secara Statis -->
+    <!-- Menempelkan Fragment Secara Statis -->
+    <fragment
+        android:id="@+id/fragment_statis_view"
+        android:name="com.example.fragmentexample.StatisFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:layout="@layout/fragment_statis" />
+</LinearLayout>
